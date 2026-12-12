@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="نَبْتَة — دليل النباتات المنزلية: تعرّف على نباتات تناسب بيتك وتعلّم كيف تعتني بها من أول ورقة."
+    />
+    <title>نَبْتَة | دليل النباتات المنزلية</title>
+
+    <!-- Vendor CSS -->
+    <link rel="stylesheet" href="css/vendor/bootstrap.rtl.min.css" />
+    <link rel="stylesheet" href="css/vendor/fontawesome.min.css" />
+    <link rel="stylesheet" href="css/vendor/toastr.min.css" />
+
+    <!-- Project CSS -->
+    <link rel="stylesheet" href="css/wowslider.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Semantic Header & Navigation -->
+    <header class="nabta-header">
+      <nav class="navbar navbar-expand-lg nabta-navbar" aria-label="التنقل الرئيسي">
+        <div class="nabta-container d-flex flex-wrap align-items-center justify-content-between">
+          <a class="nabta-brand" href="index.html">
+            <span class="nabta-logo-mark" aria-hidden="true">
+              <i class="fa-solid fa-seedling"></i>
+            </span>
+            <span>نَبْتَة</span>
+          </a>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#nabtaNavMenu"
+            aria-controls="nabtaNavMenu"
+            aria-expanded="false"
+            aria-label="تبديل القائمة"
+          >
+            <i class="fa-solid fa-bars"></i>
+          </button>
+
+          <div class="collapse navbar-collapse justify-content-between" id="nabtaNavMenu">
+            <ul class="navbar-nav mx-lg-auto nabta-nav-links">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="index.html">الرئيسية</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="html/plants.html">مكتبة النباتات</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="html/care-guide.html">دليل العناية</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="html/contact.html">تواصل معنا</a>
+              </li>
+            </ul>
+
+            <div class="nabta-auth-actions">
+              <a class="nabta-login-link" href="html/login.html">دخول</a>
+              <a class="btn-nabta-primary btn-nabta-sm" href="html/signup.html">إنشاء حساب</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero Section with WowSlider -->
+      <section class="hero-section" aria-label="عرض يوميات نبتة">
+        <div class="nabta-container">
+          <div class="nabta-hero-grid">
+            <!-- Hero Text Column -->
+            <div class="hero-content-col">
+              <span class="nabta-eyebrow-pill">
+                <i class="fa-solid fa-leaf" aria-hidden="true"></i>
+                دليل النباتات المنزلية
+              </span>
+
+              <div id="heroCopyBlock" class="hero-copy-fade">
+                <h1 id="heroTitle" class="hero-title">
+                  مساحة صغيرة،<br />حياة أكثر.
+                </h1>
+                <p id="heroSubtitle" class="hero-subtitle">
+                  تعرّف على نباتات تناسب بيتك، وتعلّم كيف تعتني بها من أول ورقة.
+                </p>
+              </div>
+
+              <div class="hero-actions">
+                <a href="html/plants.html" class="btn-nabta-primary">
+                  <span>استكشف النباتات</span>
+                  <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+                </a>
+                <a href="html/care-guide.html" class="btn-nabta-outline">دليل العناية</a>
+              </div>
+
+              <div class="slider-controls-bar">
+                <div class="slider-arrow-group">
+                  <button
+                    type="button"
+                    id="heroPrevBtn"
+                    class="slider-circle-btn"
+                    aria-label="الشريحة السابقة"
+                  >
+                    <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                  </button>
+                  <button
+                    type="button"
+                    id="heroNextBtn"
+                    class="slider-circle-btn"
+                    aria-label="الشريحة التالية"
+                  >
+                    <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+                  </button>
+                </div>
+
+                <div class="slider-counter-meta">
+                  <span id="heroCounter" class="slider-counter-num">01 / 02</span>
+                  <span>من يوميات نبتة</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Hero WowSlider Image Column -->
+            <div class="hero-slider-col">
+              <div id="wowslider-container1" role="region" aria-roledescription="carousel" aria-label="معرض يوميات نبتة">
+                <div class="ws_images">
+                  <ul>
+                    <li
+                      class="ws_active"
+                      data-title="مساحة صغيرة،<br />حياة أكثر."
+                      data-subtitle="تعرّف على نباتات تناسب بيتك، وتعلّم كيف تعتني بها من أول ورقة."
+                    >
+                      <img
+                        src="images/monstera.jpg"
+                        alt="نبتة مونستيرا في أصيص فخاري داخل غرفة مشمسة"
+                        title="مساحة صغيرة، حياة أكثر"
+                      />
+                      <span class="ws-title">مونستيرا — ضوء ساطع غير مباشر</span>
+                    </li>
+                    <li
+                      data-title="القليل من الماء،<br />الكثير من العناية."
+                      data-subtitle="تعلّم كيف تقرأ علامات العطش وتختار وقت الريّ المناسب لنبتتك."
+                    >
+                      <img
+                        src="images/watering-pothos.jpg"
+                        alt="سقي نبتة البوتس بإبريق نحاسي بعناية"
+                        title="القليل من الماء، الكثير من العناية"
+                      />
+                      <span class="ws-title">البوتس — افحص التربة قبل الريّ</span>
+                    </li>
+                  </ul>
+                </div>
+
+                <a href="#" class="ws_prev" aria-label="السابق">
+                  <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+                </a>
+                <a href="#" class="ws_next" aria-label="التالي">
+                  <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                </a>
+
+                <div class="ws_bullets" role="tablist" aria-label="اختيار شريحة">
+                  <a href="#" class="ws_selbull" role="tab" aria-selected="true" title="الشريحة الأولى">1</a>
+                  <a href="#" role="tab" aria-selected="false" title="الشريحة الثانية">2</a>
+                </div>
+                <div class="ws_shadow"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 01: Featured Plants (CSS Grid) -->
+      <section class="nabta-section nabta-section-divider" aria-labelledby="featuredPlantsHeading">
+        <div class="nabta-container">
+          <span class="nabta-eyebrow">٠١ / اختيارات نبتة</span>
+          <div class="section-header-row">
+            <div>
+              <h2 id="featuredPlantsHeading" class="section-heading">نباتات لبداية خضراء</h2>
+            </div>
+            <a href="html/plants.html" class="section-more-link">
+              <span>عرض مكتبة النباتات</span>
+              <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+            </a>
+          </div>
+
+          <div class="plants-grid">
+            <!-- Card 1: Monstera -->
+            <article class="plant-card">
+              <div class="plant-card-media">
+                <img src="images/monstera.jpg" alt="نبتة مونستيرا ديليسيوزا" loading="lazy" />
+              </div>
+              <div class="plant-card-body">
+                <span class="plant-badge">ضوء ساطع غير مباشر</span>
+                <h3 class="plant-name">مونستيرا</h3>
+                <p class="plant-latin">Monstera deliciosa</p>
+                <div class="plant-card-footer">
+                  <button
+                    type="button"
+                    class="plant-tips-btn"
+                    data-ajax-modal="html/modals/modal-monstera.html"
+                    data-modal-title="مونستيرا — نصائح العناية"
+                    data-fallback-key="monstera"
+                  >
+                    <span>نصائح العناية</span>
+                    <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 2: Sansevieria -->
+            <article class="plant-card">
+              <div class="plant-card-media">
+                <img src="images/sansevieria.jpg" alt="نبتة سانسيفيريا جلد النمر" loading="lazy" />
+              </div>
+              <div class="plant-card-body">
+                <span class="plant-badge">تتحمّل الضوء الخافت</span>
+                <h3 class="plant-name">سانسيفيريا</h3>
+                <p class="plant-latin">Dracaena trifasciata</p>
+                <div class="plant-card-footer">
+                  <button
+                    type="button"
+                    class="plant-tips-btn"
+                    data-ajax-modal="html/modals/modal-sansevieria.html"
+                    data-modal-title="سانسيفيريا — نصائح العناية"
+                    data-fallback-key="sansevieria"
+                  >
+                    <span>نصائح العناية</span>
+                    <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 3: Pothos -->
+            <article class="plant-card">
+              <div class="plant-card-media">
+                <img src="images/pothos.jpg" alt="نبتة بوتس متدلية" loading="lazy" />
+              </div>
+              <div class="plant-card-body">
+                <span class="plant-badge">مناسبة للمبتدئين</span>
+                <h3 class="plant-name">بوتس</h3>
+                <p class="plant-latin">Epipremnum aureum</p>
+                <div class="plant-card-footer">
+                  <button
+                    type="button"
+                    class="plant-tips-btn"
+                    data-ajax-modal="html/modals/modal-pothos.html"
+                    data-modal-title="بوتس — نصائح العناية"
+                    data-fallback-key="pothos"
+                  >
+                    <span>نصائح العناية</span>
+                    <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 02: Dark Botanical Feature Banner -->
+      <section class="nabta-section pt-2" aria-labelledby="careBannerHeading">
+        <div class="nabta-container">
+          <div class="care-banner-card">
+            <div class="care-banner-content">
+              <span class="care-banner-eyebrow">٠٢ / دليل العناية</span>
+              <h2 id="careBannerHeading" class="care-banner-title">العناية تبدأ بالملاحظة.</h2>
+              <p class="care-banner-text">
+                راقب الضوء والتربة قبل أن تسقي. خطوات بسيطة تصنع فارقاً كبيراً.
+              </p>
+              <a href="html/care-guide.html" class="btn-nabta-light">
+                <span>اقرأ دليل العناية</span>
+                <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+              </a>
+            </div>
+            <div class="care-banner-media">
+              <img
+                src="images/watering-pothos.jpg"
+                alt="سقي النباتات الداخلية برفق وبكمية مناسبة"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Semantic Footer -->
+    <footer class="nabta-footer">
+      <div class="nabta-container">
+        <div class="nabta-footer-inner">
+          <div class="footer-brand-wrap">
+            <a class="footer-brand" href="index.html">
+              <span class="footer-logo-mark" aria-hidden="true">
+                <i class="fa-solid fa-seedling"></i>
+              </span>
+              <span>نَبْتَة</span>
+            </a>
+            <p class="footer-tagline">NABTA / PLANT JOURNAL</p>
+          </div>
+
+          <ul class="footer-links">
+            <li><a href="html/plants.html">مكتبة النباتات</a></li>
+            <li><a href="html/care-guide.html">دليل العناية</a></li>
+            <li><a href="html/contact.html">تواصل معنا</a></li>
+          </ul>
+
+          <p class="footer-copy">© ٢٠٢٦ نَبْتَة</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Shared Bootstrap Ajax Modal -->
+    <div
+      class="modal fade nabta-modal"
+      id="nabtaModal"
+      tabindex="-1"
+      aria-labelledby="nabtaModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title" id="nabtaModalLabel">نصائح العناية</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="إغلاق"></button>
+          </div>
+          <div class="modal-body" id="nabtaModalBody"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Vendor & App Scripts -->
+    <script src="js/vendor/jquery-3.7.1.min.js"></script>
+    <script src="js/vendor/bootstrap.bundle.min.js"></script>
+    <script src="js/vendor/toastr.min.js"></script>
+    <script src="js/wowslider.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

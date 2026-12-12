@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="دليل العناية بالنباتات في نَبْتَة — الضوء والري حسب النبتة وأسئلة شائعة." />
+    <title>دليل العناية | نَبْتَة</title>
+
+    <link rel="stylesheet" href="../css/vendor/bootstrap.rtl.min.css" />
+    <link rel="stylesheet" href="../css/vendor/fontawesome.min.css" />
+    <link rel="stylesheet" href="../css/vendor/toastr.min.css" />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <header class="nabta-header">
+      <nav class="navbar navbar-expand-lg nabta-navbar" aria-label="التنقل الرئيسي">
+        <div class="nabta-container d-flex flex-wrap align-items-center justify-content-between">
+          <a class="nabta-brand" href="../index.html">
+            <span class="nabta-logo-mark" aria-hidden="true">
+              <i class="fa-solid fa-seedling"></i>
+            </span>
+            <span>نَبْتَة</span>
+          </a>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#nabtaNavMenu"
+            aria-controls="nabtaNavMenu"
+            aria-expanded="false"
+            aria-label="تبديل القائمة"
+          >
+            <i class="fa-solid fa-bars"></i>
+          </button>
+
+          <div class="collapse navbar-collapse justify-content-between" id="nabtaNavMenu">
+            <ul class="navbar-nav mx-lg-auto nabta-nav-links">
+              <li class="nav-item">
+                <a class="nav-link" href="../index.html">الرئيسية</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="plants.html">مكتبة النباتات</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="care-guide.html">دليل العناية</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contact.html">تواصل معنا</a>
+              </li>
+            </ul>
+
+            <div class="nabta-auth-actions">
+              <a class="nabta-login-link" href="login.html">دخول</a>
+              <a class="btn-nabta-primary btn-nabta-sm" href="signup.html">إنشاء حساب</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero-header">
+        <div class="nabta-container">
+          <span class="nabta-eyebrow">٠٢ / العناية</span>
+          <h1 class="page-hero-title">دليل العناية بالنباتات</h1>
+          <p class="page-hero-lead">
+            ابدأ بالضوء، ثم تحقق من التربة. احتياجات النبتة أهم من موعد ثابت للري.
+          </p>
+        </div>
+      </section>
+
+      <!-- Table Section: Light & Watering Guide -->
+      <section class="nabta-section" aria-labelledby="careTableHeading">
+        <div class="nabta-container">
+          <div class="section-header-row">
+            <div>
+              <h2 id="careTableHeading" class="section-heading">الضوء والري حسب النبتة</h2>
+              <p class="section-sub">هذه مؤشرات عامة. افحص رطوبة التربة قبل الري.</p>
+            </div>
+          </div>
+
+          <div class="nabta-table-card">
+            <div class="table-responsive">
+              <table class="table nabta-table">
+                <thead>
+                  <tr>
+                    <th scope="col">النبتة</th>
+                    <th scope="col">الإضاءة</th>
+                    <th scope="col">متى تسقي؟</th>
+                    <th scope="col">صعوبة العناية</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>مونستيرا</td>
+                    <td>ساطعة غير مباشرة</td>
+                    <td>عند جفاف أول ٣–٥ سم</td>
+                    <td>سهلة</td>
+                  </tr>
+                  <tr>
+                    <td>سانسيفيريا</td>
+                    <td>متوسطة، وتتحمّل الخافتة</td>
+                    <td>بعد جفاف التربة تماماً</td>
+                    <td>سهلة جداً</td>
+                  </tr>
+                  <tr>
+                    <td>بوتس</td>
+                    <td>متوسطة غير مباشرة</td>
+                    <td>عند جفاف سطح التربة</td>
+                    <td>سهلة جداً</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ Section (Ajax Modals) -->
+      <section class="nabta-section pt-0" aria-labelledby="faqHeading">
+        <div class="nabta-container">
+          <div class="section-header-row">
+            <h2 id="faqHeading" class="section-heading">أسئلة شائعة</h2>
+          </div>
+
+          <div class="faq-grid">
+            <article class="faq-card">
+              <h3 class="faq-card-title">كيف أعرف أن وقت الري قد حان؟</h3>
+              <p class="faq-card-text">افحص التربة قبل استخدام إبريق الري.</p>
+              <button
+                type="button"
+                class="plant-tips-btn mt-auto"
+                data-ajax-modal="modals/modal-watering.html"
+                data-modal-title="كيف أسقي نبتتي؟"
+                data-fallback-key="watering"
+              >
+                <span>اقرأ النصيحة</span>
+                <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+              </button>
+            </article>
+
+            <article class="faq-card">
+              <h3 class="faq-card-title">أين أضع نبتتي؟</h3>
+              <p class="faq-card-text">اختر مكاناً يصله الضوء دون أن تحترق الأوراق.</p>
+              <button
+                type="button"
+                class="plant-tips-btn mt-auto"
+                data-ajax-modal="modals/modal-placement.html"
+                data-modal-title="أين أضع نبتتي؟"
+                data-fallback-key="placement"
+              >
+                <span>اقرأ النصيحة</span>
+                <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+              </button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Care Video & Semantic Aside Checklist -->
+      <section class="nabta-section pt-0" aria-labelledby="videoChecklistHeading">
+        <div class="nabta-container">
+          <div class="care-media-aside-grid">
+            <div class="nabta-video-card">
+              <div class="nabta-video-wrapper">
+                <video controls preload="metadata" poster="../images/watering-pothos.jpg">
+                  <source src="../videos/plant-care.mp4" type="video/mp4" />
+                  متصفحك لا يدعم تشغيل الفيديو.
+                </video>
+              </div>
+              <h3 id="videoChecklistHeading" class="h5 fw-bold mt-3 mb-1">
+                لحظة عناية هادئة بالنباتات
+              </h3>
+              <p class="text-secondary small mb-0">
+                فيديو قصير يذكّرنا بأن مراقبة الأوراق والتربة جزء ممتع من الروتين اليومي.
+              </p>
+            </div>
+
+            <aside class="nabta-aside-card" aria-label="روتين العناية الأسبوعي">
+              <div>
+                <h4 class="h5 fw-bold mb-2">روتين العناية الأسبوعي</h4>
+                <h5 class="h6 text-secondary fw-normal mb-2">خطوات سريعة تحافظ على صحة أوراقك</h5>
+                <ul class="nabta-checklist">
+                  <li>افحص جفاف سطح التربة قبل إضافة أي ماء.</li>
+                  <li>أدِر الأصيص قليلاً لتتوزّع الإضاءة على جميع الأوراق.</li>
+                  <li>امسح الغبار عن الأوراق العريضة بلطف.</li>
+                  <li>تأكّد من تصريف الماء الزائد من صحن الأصيص.</li>
+                </ul>
+              </div>
+
+              <div class="mt-4 pt-2 border-top">
+                <h6 class="small text-muted mb-2">تذكير سريع</h6>
+                <button
+                  type="button"
+                  class="btn-nabta-primary btn-nabta-sm"
+                  data-toast-title="تم تفعيل التذكير"
+                  data-toast-message="تذكّر فحص رطوبة التربة قبل الري الأسبوعي."
+                >
+                  <i class="fa-regular fa-bell" aria-hidden="true"></i>
+                  <span>فعّل تذكير الفحص</span>
+                </button>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="nabta-footer">
+      <div class="nabta-container">
+        <div class="nabta-footer-inner">
+          <div class="footer-brand-wrap">
+            <a class="footer-brand" href="../index.html">
+              <span class="footer-logo-mark" aria-hidden="true">
+                <i class="fa-solid fa-seedling"></i>
+              </span>
+              <span>نَبْتَة</span>
+            </a>
+            <p class="footer-tagline">NABTA / PLANT JOURNAL</p>
+          </div>
+
+          <ul class="footer-links">
+            <li><a href="plants.html">مكتبة النباتات</a></li>
+            <li><a href="care-guide.html">دليل العناية</a></li>
+            <li><a href="contact.html">تواصل معنا</a></li>
+          </ul>
+
+          <p class="footer-copy">© ٢٠٢٦ نَبْتَة</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Shared Bootstrap Ajax Modal -->
+    <div
+      class="modal fade nabta-modal"
+      id="nabtaModal"
+      tabindex="-1"
+      aria-labelledby="nabtaModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title" id="nabtaModalLabel">نصيحة العناية</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="إغلاق"></button>
+          </div>
+          <div class="modal-body" id="nabtaModalBody"></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="../js/vendor/jquery-3.7.1.min.js"></script>
+    <script src="../js/vendor/bootstrap.bundle.min.js"></script>
+    <script src="../js/vendor/toastr.min.js"></script>
+    <script src="../js/main.js"></script>
+  </body>
+</html>

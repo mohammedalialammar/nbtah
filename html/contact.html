@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="تواصل مع فريق نَبْتَة — أرسل سؤالك عن نبتتك أو اقترح دليلاً جديداً." />
+    <title>تواصل معنا | نَبْتَة</title>
+
+    <link rel="stylesheet" href="../css/vendor/bootstrap.rtl.min.css" />
+    <link rel="stylesheet" href="../css/vendor/fontawesome.min.css" />
+    <link rel="stylesheet" href="../css/vendor/toastr.min.css" />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <header class="nabta-header">
+      <nav class="navbar navbar-expand-lg nabta-navbar" aria-label="التنقل الرئيسي">
+        <div class="nabta-container d-flex flex-wrap align-items-center justify-content-between">
+          <a class="nabta-brand" href="../index.html">
+            <span class="nabta-logo-mark" aria-hidden="true">
+              <i class="fa-solid fa-seedling"></i>
+            </span>
+            <span>نَبْتَة</span>
+          </a>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#nabtaNavMenu"
+            aria-controls="nabtaNavMenu"
+            aria-expanded="false"
+            aria-label="تبديل القائمة"
+          >
+            <i class="fa-solid fa-bars"></i>
+          </button>
+
+          <div class="collapse navbar-collapse justify-content-between" id="nabtaNavMenu">
+            <ul class="navbar-nav mx-lg-auto nabta-nav-links">
+              <li class="nav-item">
+                <a class="nav-link" href="../index.html">الرئيسية</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="plants.html">مكتبة النباتات</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="care-guide.html">دليل العناية</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="contact.html">تواصل معنا</a>
+              </li>
+            </ul>
+
+            <div class="nabta-auth-actions">
+              <a class="nabta-login-link" href="login.html">دخول</a>
+              <a class="btn-nabta-primary btn-nabta-sm" href="signup.html">إنشاء حساب</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero-header">
+        <div class="nabta-container">
+          <span class="nabta-eyebrow">٠٣ / تواصل</span>
+          <h1 class="page-hero-title">تواصل معنا</h1>
+          <p class="page-hero-lead">
+            عندك سؤال عن نبتة أو فكرة لدليل جديد؟ يسعدنا أن نسمع منك.
+          </p>
+        </div>
+      </section>
+
+      <section class="nabta-section" aria-label="نموذج التواصل ومعلومات الاتصال">
+        <div class="nabta-container">
+          <div class="contact-grid">
+            <!-- Contact Form Card -->
+            <div class="nabta-form-card">
+              <h2 class="nabta-form-card-title">أرسل رسالة</h2>
+
+              <form id="contactForm" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="contactName" class="nabta-label">الاسم</label>
+                    <input
+                      type="text"
+                      id="contactName"
+                      class="nabta-input"
+                      placeholder="اسمك الكامل"
+                      required
+                    />
+                    <span class="invalid-feedback-msg">يرجى إدخال اسمك الكامل.</span>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="contactEmail" class="nabta-label">البريد الإلكتروني</label>
+                    <input
+                      type="email"
+                      id="contactEmail"
+                      class="nabta-input"
+                      placeholder="name@example.com"
+                      dir="ltr"
+                      style="text-align: right;"
+                      required
+                    />
+                    <span class="invalid-feedback-msg">أدخل بريداً إلكترونياً صالحاً.</span>
+                  </div>
+
+                  <div class="col-12">
+                    <label for="contactSubject" class="nabta-label">الموضوع</label>
+                    <input
+                      type="text"
+                      id="contactSubject"
+                      class="nabta-input"
+                      placeholder="مثال: العناية بنبتة البوتس"
+                      required
+                    />
+                    <span class="invalid-feedback-msg">يرجى كتابة موضوع الرسالة.</span>
+                  </div>
+
+                  <div class="col-12">
+                    <label for="contactMessage" class="nabta-label">الرسالة</label>
+                    <textarea
+                      id="contactMessage"
+                      class="nabta-textarea"
+                      rows="5"
+                      placeholder="اكتب رسالتك هنا..."
+                      required
+                    ></textarea>
+                    <span class="invalid-feedback-msg">اكتب رسالتك (٨ أحرف على الأقل).</span>
+                  </div>
+
+                  <div class="col-12 d-flex justify-content-end mt-3">
+                    <button type="submit" class="btn-nabta-primary">
+                      <span>إرسال الرسالة</span>
+                      <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+
+            <!-- Semantic Aside Contact & Font Awesome Social Icons -->
+            <aside class="nabta-aside-card" aria-label="أهلاً بك في نبتة">
+              <div>
+                <h3 class="h5 fw-bold mb-2">أهلاً بك في نَبْتَة</h3>
+                <p class="text-secondary small mb-3">
+                  أرسل سؤالك وسنحاول مساعدتك في العثور على إجابة.
+                </p>
+                <a href="mailto:hello@nabta.example" class="contact-email-link">
+                  hello@nabta.example
+                </a>
+              </div>
+
+              <div class="mt-4 pt-3 border-top">
+                <h4 class="h6 fw-bold mb-2">تابع نَبْتَة</h4>
+                <div class="social-links-row">
+                  <a
+                    href="https://instagram.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="social-icon-btn"
+                    aria-label="إنستغرام"
+                  >
+                    <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                  </a>
+                  <a
+                    href="https://x.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="social-icon-btn"
+                    aria-label="إكس"
+                  >
+                    <i class="fa-brands fa-x-twitter" aria-hidden="true"></i>
+                  </a>
+                  <a
+                    href="https://tiktok.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="social-icon-btn"
+                    aria-label="تيك توك"
+                  >
+                    <i class="fa-brands fa-tiktok" aria-hidden="true"></i>
+                  </a>
+                  <a
+                    href="https://youtube.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="social-icon-btn"
+                    aria-label="يوتيوب"
+                  >
+                    <i class="fa-brands fa-youtube" aria-hidden="true"></i>
+                  </a>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="nabta-footer">
+      <div class="nabta-container">
+        <div class="nabta-footer-inner">
+          <div class="footer-brand-wrap">
+            <a class="footer-brand" href="../index.html">
+              <span class="footer-logo-mark" aria-hidden="true">
+                <i class="fa-solid fa-seedling"></i>
+              </span>
+              <span>نَبْتَة</span>
+            </a>
+            <p class="footer-tagline">NABTA / PLANT JOURNAL</p>
+          </div>
+
+          <ul class="footer-links">
+            <li><a href="plants.html">مكتبة النباتات</a></li>
+            <li><a href="care-guide.html">دليل العناية</a></li>
+            <li><a href="contact.html">تواصل معنا</a></li>
+          </ul>
+
+          <p class="footer-copy">© ٢٠٢٦ نَبْتَة</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../js/vendor/jquery-3.7.1.min.js"></script>
+    <script src="../js/vendor/bootstrap.bundle.min.js"></script>
+    <script src="../js/vendor/toastr.min.js"></script>
+    <script src="../js/main.js"></script>
+  </body>
+</html>
